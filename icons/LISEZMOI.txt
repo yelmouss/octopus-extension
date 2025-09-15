@@ -1,0 +1,11 @@
+# Icônes temporaires
+
+Ce dossier doit contenir les icônes suivantes :
+- icon16.png (16x16 pixels)
+- icon32.png (32x32 pixels)
+- icon48.png (48x48 pixels)
+- icon128.png (128x128 pixels)
+
+Thème suggéré : Couleurs orange/noir pour représenter Octopus
+
+En attendant, vous pouvez créer des icônes simples ou utiliser des icônes par défaut.

@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Octopus Admin Access",
+  "version": "1.0.0",
+  "description": "Accès rapide à l'administration WordPress pour les sites de l'agence Octopus",
+  "permissions": ["activeTab", "tabs", "storage", "scripting"],
+  "host_permissions": ["https://okt.weshore-iwp.com/*", "*://*/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Octopus Admin Access",
+    "default_icon": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://okt.weshore-iwp.com/sites*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
