@@ -99,4 +99,4 @@ Si vous souhaitez personnaliser les icônes :
 - Thème recommandé : Design Octopus avec couleurs orange
 
 ## Support
-Pour toute question ou problème, contactez l'équipe technique de We-Infinite.
+Pour toute question ou problème, contactez Yassine EL MOUSS.
